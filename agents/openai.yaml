@@ -1,0 +1,13 @@
+interface:
+  display_name: Naskah & Storyboard Motion
+  short_description: Naskah dan storyboard video vertikal dari topik
+  default_prompt: $motion-storyboard N+1 Query di Laravel
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
